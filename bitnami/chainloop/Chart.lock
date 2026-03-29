@@ -1,0 +1,12 @@
+dependencies:
+- name: common
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 2.30.0
+- name: postgresql
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 16.6.4
+- name: vault
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 1.7.5
+digest: sha256:dedd5038531540959ea261afa754565da9714bb621f9115734d912d504c1d1cf
+generated: "2025-04-24T07:05:41.969623631Z"

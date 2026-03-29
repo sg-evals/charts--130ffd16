@@ -1,0 +1,15 @@
+dependencies:
+- name: rabbitmq
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 16.0.0
+- name: mariadb
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 20.5.3
+- name: kafka
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 32.2.1
+- name: common
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 2.30.0
+digest: sha256:6d31b38885cd491a0b5fbbf102b986b7043c1811df8850edce74de154af57435
+generated: "2025-04-28T08:50:44.204869788Z"

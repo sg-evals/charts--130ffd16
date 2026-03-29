@@ -1,0 +1,12 @@
+dependencies:
+- name: postgresql
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 16.6.6
+- name: common
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 2.30.0
+- name: cassandra
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 12.3.5
+digest: sha256:2e0c32955b21a7baf6ddaf37cf46aed551c0697bf862a98ddc3cdeef32d7d409
+generated: "2025-04-26T21:32:48.319170354Z"

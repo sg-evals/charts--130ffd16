@@ -1,0 +1,12 @@
+dependencies:
+- name: minio
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 16.0.8
+- name: postgresql
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 16.6.4
+- name: common
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 2.30.0
+digest: sha256:9d85300a380d9a8db9355d0669a4dfad515f04aa5be37f4b83c69b2d8ace104d
+generated: "2025-04-24T13:57:40.52776296Z"
